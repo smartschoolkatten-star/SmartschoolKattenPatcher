@@ -1,12 +1,12 @@
 {
-  "tag": "katten-r50",
-  "versionCode": 120300050,
+  "tag": "katten-r51",
+  "versionCode": 120300051,
   "applicationId": "be.smartschoolkatten.mobile.test",
   "certificateSha256": "46779911de34ad9d90930c654e888cdf6c13873634a90995fceeed851722e783",
-  "sha256": "4b85959f9488b0d751ff8524b29acc8c8029a8ddc1ce84cd71b4ebd392545a2a",
+  "sha256": "fe25f08772bc0baf75c7d7c9432070d9603f0825eac9a93c77c0ec6d25abbc47",
   "size": 32776079,
-  "transportSha256": "b80a12e56dd117949417dffa13de362a9e872fb975149fd5c0b781cd1d238ec6",
-  "sourceCommit": "115053339a2f4c328e8c12aa77d8729e99fc513c",
+  "transportSha256": "9a3c5aa741cfc6bd3038d78e7ce23538f7e443a0680cd0e33635ebcb8c84af32",
+  "sourceCommit": "81c05569ab548113d2e96b9f8d29c49c98042e10",
   "parts": [
     "part-000.bin",
     "part-001.bin",
