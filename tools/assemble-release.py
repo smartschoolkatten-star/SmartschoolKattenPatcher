@@ -39,5 +39,5 @@ with zipfile.ZipFile(apk) as package:
                     if names[struct.unpack_from("<i",data,at+4)[0]]=="debuggable":
                         assert struct.unpack_from("<I",data,at+16)[0]==0,"Development APK cannot be published"
 apk.with_suffix(".apk.sha256").write_text(manifest["sha256"]+"  Smartschool-Katten.apk\n")
-(output / "notes.md").write_text("Smartschool Katten voor Android.\n\n- Rechtstreeks installeren als APK, met ingebouwde updatecontrole.\n- Werkende profielfoto-instellingen en een volledig aanklikbare streakpil.\n- Screenshots op de leerlingenkaart.\n\nAndroid 12L of nieuwer, 64-bits ARM.\n")
+(output / "notes.md").write_text("Smartschool Katten voor Android.\n\n- Rechtstreeks installeren als APK, met ingebouwde updatecontrole.\n- 60 standaardfoto's met knoppen per categorie.\n- De vertrouwde streakbalk wordt goud bij de gouden muis.\n\nAndroid 12L of nieuwer, 64-bits ARM.\n")
 print("PASS signed release transport, SHA-256, version and production manifest")
