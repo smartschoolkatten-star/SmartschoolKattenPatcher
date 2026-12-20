@@ -1,12 +1,12 @@
 {
-  "tag": "katten-r47",
-  "versionCode": 120300047,
+  "tag": "katten-r50",
+  "versionCode": 120300050,
   "applicationId": "be.smartschoolkatten.mobile.test",
   "certificateSha256": "46779911de34ad9d90930c654e888cdf6c13873634a90995fceeed851722e783",
-  "sha256": "f6c86bda77b9e6510c8ec88503b468df573110c5f26135f5b90fe5f4397270fe",
-  "size": 29787751,
-  "transportSha256": "0bc813a99a6068f8bbc228abd059715f6c0da5b5d462b9359056e3d27f12739f",
-  "sourceCommit": "ed99078f882ebcff123ea69ec62d7fc182dec63e",
+  "sha256": "4b85959f9488b0d751ff8524b29acc8c8029a8ddc1ce84cd71b4ebd392545a2a",
+  "size": 32776079,
+  "transportSha256": "b80a12e56dd117949417dffa13de362a9e872fb975149fd5c0b781cd1d238ec6",
+  "sourceCommit": "115053339a2f4c328e8c12aa77d8729e99fc513c",
   "parts": [
     "part-000.bin",
     "part-001.bin",
@@ -41,6 +41,11 @@
     "part-030.bin",
     "part-031.bin",
     "part-032.bin",
-    "part-033.bin"
+    "part-033.bin",
+    "part-034.bin",
+    "part-035.bin",
+    "part-036.bin",
+    "part-037.bin",
+    "part-038.bin"
   ]
 }
